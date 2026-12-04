@@ -1,0 +1,470 @@
+<!DOCTYPE html><html>
+<head>
+    <title>Poornima | Portfolio</title>
+    <style>nav {
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+body 
+{
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1 {
+    color: #00e5ff;
+    text-align: center;
+    font-size: 40px;
+}
+
+h2 {
+    color: #00e5ff;
+    border-bottom: 2px solid #00e5ff;
+    padding-bottom: 8px;
+}
+
+p, li {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+header {
+    text-align: center;
+    padding: 40px;
+    background: #ffffff15;
+    border-radius: 15px;
+}
+
+section {
+    background: #ffffff10;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 15px;
+}
+
+li {
+    margin: 8px;
+}
+
+li:hover {
+    color: #00e5ff;
+    transition: 0.3s;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+</style>
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #100d20;
+        color: white;
+    }
+
+    /* Navigation */
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 22px 8%;
+        background: #19152e;
+        position: sticky;
+        top: 0;
+    }
+
+    nav h2 {
+        color: #c084fc;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #c084fc;
+    }
+
+    /* Home Section */
+
+    .home {
+        min-height: 85vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .home h1 {
+        font-size: 55px;
+        margin-bottom: 15px;
+    }
+
+    .home h1 span {
+        color: #c084fc;
+    }
+
+    .home p {
+        color: #c5bfd9;
+        font-size: 19px;
+        margin-bottom: 30px;
+    }
+
+    .btn {
+        background: #a855f7;
+        color: white;
+        padding: 13px 28px;
+        border-radius: 30px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #7e22ce;
+        transform: scale(1.05);
+    }
+
+    /* Common Sections */
+
+    section {
+        padding: 75px 10%;
+    }
+
+    .heading {
+        text-align: center;
+        font-size: 32px;
+        color: #c084fc;
+        margin-bottom: 35px;
+    }
+
+    .about {
+        text-align: center;
+        background: #19152e;
+        border-radius: 20px;
+        padding: 45px;
+        line-height: 2;
+    }
+
+    /* Cards */
+
+    .cards {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .card {
+        background: #211b3b;
+        padding: 30px;
+        width: 230px;
+        text-align: center;
+        border-radius: 15px;
+        border: 1px solid #443568;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        border-color: #c084fc;
+        box-shadow: 0 5px 25px #a855f744;
+    }
+
+    .card h3 {
+        color: #c084fc;
+        margin-bottom: 15px;
+    }
+
+    .card p {
+        color: #d0c9e0;
+        line-height: 1.6;
+    }
+
+    /* Contact */
+
+    .contact {
+        text-align: center;
+        background: #19152e;
+        border-radius: 20px;
+        line-height: 2.5;
+    }
+
+    .contact p {
+        color: #d0c9e0;
+    }
+
+    /* Footer */
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        color: #aaa;
+        background: #0a0815;
+    }
+
+    @media (max-width: 600px) {
+        nav {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        nav a {
+            margin: 8px;
+            font-size: 13px;
+        }
+
+        .home h1 {
+            font-size: 36px;
+        }
+
+        section {
+            padding: 50px 6%;
+        }
+    }
+    body {
+    background: radial-gradient(circle at top right, #302052, #100d20 60%);
+}
+
+/* Glowing background circles */
+.home {
+    position: relative;
+    overflow: hidden;
+}
+
+.home::before {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: #a855f7;
+    filter: blur(150px);
+    opacity: 0.35;
+    top: 15%;
+    left: 10%;
+    z-index: 0;
+}
+
+.home h1, .home p, .home a {
+    position: relative;
+    z-index: 1;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    background: #19152e;
+    border-radius: 20px;
+    border: 1px solid #443568;
+}
+
+.contact-form label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #c084fc;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #443568;
+    border-radius: 10px;
+    background: #100d20;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #c084fc;
+}
+
+.contact-form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    background: #a855f7;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #7e22ce;
+    transform: scale(1.02);
+}
+
+
+</style>
+
+</head><body><nav>
+    <h2>POORNIMA</h2>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="home" id="home">
+
+    <div class="home" id="home">
+
+
+
+    <h1>Hello, I'm <span>Poornima</span></h1>
+
+    <p>Engineering Student | Tech Enthusiast | Future Developer</p>
+
+    <a href="#about" class="btn">Explore My Portfolio</a>
+
+</div>
+
+</div>
+
+<section id="about">
+
+    <h2 class="heading">About Me</h2>
+
+    <div class="about">
+
+        <p>
+            Hello! My name is Poornima.
+            I am an engineering student passionate about
+            programming, technology and creativity.
+        </p>
+
+        <p>
+            I enjoy learning new technologies,
+            developing projects and improving my
+            technical skills.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2 class="heading">My Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Creating and designing web pages.</p>
+        </div>
+
+        <div class="card">
+            <h3>C Programming</h3>
+            <p>Learning programming logic and problem solving.</p>
+        </div>
+
+        <div class="card">
+            <h3>Communication</h3>
+            <p>Teamwork and effective communication.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2 class="heading">My Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>A website showcasing my skills, education and projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>Alarm Sensor Project</h3>
+            <p>An engineering project based on sensor technology.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="contact">
+
+    <h2 class="heading">Contact Me</h2>
+
+    <div class="contact-form">
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number">
+
+            <label>Subject</label>
+            <input type="text" placeholder="Enter subject" required>
+
+            <label>Your Message</label>
+            <textarea rows="5" placeholder="Write your message here..." required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 POORNIMA| All Rights Reserved</p>
+
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
